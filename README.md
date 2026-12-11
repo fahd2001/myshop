@@ -10,6 +10,8 @@ Application full stack de gestion de produits : une API REST Express qui refuse 
 
 > Projet individuel — cours de programmation web avancée, automne 2025.
 
+**[▶ Essayer la démo en ligne](https://fahd2001.github.io/myshop/)** (données simulées dans le navigateur, sans serveur)
+
 ## Fonctionnalités
 
 - CRUD complet sur les produits
@@ -70,4 +72,13 @@ cd frontend
 cp .env.example .env
 npm install
 npm run dev               # http://localhost:5173
+```
+
+## Démo en ligne
+
+La démo GitHub Pages utilise `src/services/demoApi.js`, qui reproduit l'API dans le navigateur (mêmes règles de validation, données dans `localStorage`). Pour la reconstruire :
+
+```bash
+cd frontend
+VITE_DEMO=true VITE_BASE=/myshop/ npm run build
 ```

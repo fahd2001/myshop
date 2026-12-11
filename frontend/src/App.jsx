@@ -53,6 +53,9 @@ export default function App(){
 
   return (
     <div className="container">
+      {import.meta.env.VITE_DEMO === 'true' && (
+        <p className="demo-banner">Démo en ligne : les données sont simulées dans votre navigateur. <a href="https://github.com/fahd2001/myshop">Voir le code source</a></p>
+      )}
       <h1>Mini application Produits</h1>
       <div className="top-row">
         <input placeholder="Recherche par nom ou description..." value={query} onChange={e=>setQuery(e.target.value)} />
