@@ -1,4 +1,4 @@
-# MyShop — API REST de gestion de catalogue
+# MyShop : API REST de gestion de catalogue
 
 Application full stack de gestion de produits : une API REST Express qui refuse les données invalides à deux niveaux, et une interface React pour créer, rechercher, modifier et supprimer des produits.
 
@@ -8,9 +8,9 @@ Application full stack de gestion de produits : une API REST Express qui refuse 
 ![SQLite](https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-SCSS-CC6699?logo=sass&logoColor=white)
 
-> Projet individuel — cours de programmation web avancée, automne 2025.
+> Projet individuel, cours de programmation web avancée, automne 2025.
 
-**[▶ Essayer la démo en ligne](https://fahd2001.github.io/myshop/)** (données simulées dans le navigateur, sans serveur)
+**[Essayer la démo en ligne](https://fahd2001.github.io/myshop/)** (données simulées dans le navigateur, sans serveur)
 
 ## Fonctionnalités
 
